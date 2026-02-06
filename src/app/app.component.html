@@ -1,0 +1,17 @@
+@if (error()) {
+  <app-error-modal title="An error occurred!" [message]="error()" />
+}
+<header>
+  <img src="Planet-earth.png" alt="Stylized globe" />
+  <h1>Pick Your Place</h1>
+  <p>
+    Create your personal collection of places you would like to visit or you
+    have visited.
+  </p>
+</header>
+
+<main>
+  <app-available-places />
+
+  <app-user-places />
+</main>
